@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  FTTECH_INDEX: https://raw.githubusercontent.com/FTTechBrasil/CustomBoardsPublic/master/IndexFiles/package_fttech_index.json
+  FTTECH_INDEX: https://raw.githubusercontent.com/TMXTechHQ/CustomBoardsPublic/master/IndexFiles/package_fttech_index.json
 
 jobs:
   compile:
